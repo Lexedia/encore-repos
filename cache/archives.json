@@ -39,7 +39,7 @@
       "asset": "Chromason-v0.0.1-bs1.40.0-to-1.40.8-cf7968f.zip",
       "pluginPath": "Plugins/Chromason.dll",
       "sourceSha256": "3eda354c1199171bbcf56b6e4b8f8adcf851e760bdad1edee087f794532235ec",
-      "published": false
+      "published": true
     },
     "resolvedFrom": "Lexedia/Chromason@0.0.1/*-bs1.40.0-to-1.40.8-*.dll"
   },
@@ -59,7 +59,7 @@
       "asset": "Chromason-v0.0.1-bs1.40.0-to-1.40.8-5b6aa56.zip",
       "pluginPath": "Plugins/Chromason.dll",
       "sourceSha256": "c91e2a4bedb1c1aeb73d517d033757953ccbaf1ddb42588ea6efcbff8e861aaa",
-      "published": false
+      "published": true
     },
     "resolvedFrom": "Lexedia/Chromason@0.0.2/*-bs1.40.0-to-1.40.8-*.dll"
   },
@@ -79,7 +79,7 @@
       "asset": "Chromason-v0.0.1-bs1.40.0-to-1.40.8-342f1c1.zip",
       "pluginPath": "Plugins/Chromason.dll",
       "sourceSha256": "870a8ab7a3fcd3329aee4e37dfd7b7746b42b5a3749b450b9d9d5334a4cb8142",
-      "published": false
+      "published": true
     },
     "resolvedFrom": "Lexedia/Chromason@0.0.3/*-bs1.40.0-to-1.40.8-*.dll"
   },
@@ -99,7 +99,7 @@
       "asset": "Chromason-v0.0.1-bs1.42.0-to-1.44.1-342f1c1.zip",
       "pluginPath": "Plugins/Chromason.dll",
       "sourceSha256": "2de79ce88c517e1ad9d28bf6f99c164f5502596f32f6e1ce12bf2402347ec940",
-      "published": false
+      "published": true
     },
     "resolvedFrom": "Lexedia/Chromason@0.0.3/*-bs1.42.0-to-1.44.1-*.dll"
   },
@@ -119,7 +119,7 @@
       "asset": "Chromason-v0.1.0-bs1.40.0-to-1.40.8-a0f8d2f.zip",
       "pluginPath": "Plugins/Chromason.dll",
       "sourceSha256": "fa626471abb621ee606f996b9d495f64e427e703447ec3688e6b0375f3160ea4",
-      "published": false
+      "published": true
     },
     "resolvedFrom": "Lexedia/Chromason@0.1.0/*-bs1.40.0-to-1.40.8-*.dll"
   },
@@ -139,7 +139,7 @@
       "asset": "Chromason-v0.1.0-bs1.42.0-to-1.44.1-a0f8d2f.zip",
       "pluginPath": "Plugins/Chromason.dll",
       "sourceSha256": "2e1509cbd51f51794ca80507e157df685e60430498d10e9bc1a7c5a691fd7a8c",
-      "published": false
+      "published": true
     },
     "resolvedFrom": "Lexedia/Chromason@0.1.0/*-bs1.42.0-to-1.44.1-*.dll"
   },
