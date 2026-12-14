@@ -263,6 +263,102 @@
     ],
     "resolvedFrom": "NotNic182/NotCounters@BS-1.44.1/*-bs1.44.1.zip"
   },
+  "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.40.2-1.40.8.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.40.2-1.40.8.zip",
+    "sha256": "e08012d27a26f5105c71200f7da81ed509a7436563b1497d5593e272fb1c42ee",
+    "size": 13150,
+    "files": [
+      {
+        "path": "Plugins/Duplicati.dll",
+        "sha256": "33f03916e53467282c27cff98f09ae6086012c1c10111a61c379fd51fc46237a"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Duplicati@1.1.0/*-bs1.40.2-1.40.8.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.42.0-1.44.1.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.42.0-1.44.1.zip",
+    "sha256": "c0004bc93e8008794737b348e1530e08efbf95cadf0c8afd481ce15e5b09fff5",
+    "size": 13152,
+    "files": [
+      {
+        "path": "Plugins/Duplicati.dll",
+        "sha256": "8bc6408d4df60488602e83cc7301084f399097544f3a57be0f87991cd596e200"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Duplicati@1.1.0/*-bs1.42.0-1.44.1.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.1/Duplicati-1.1.1-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.1/Duplicati-1.1.1-bs1.40.8.zip",
+    "sha256": "56ec96dd2082a233a9befc3ebb8475e87f6ee83ca0f002a961f86e569bd7407c",
+    "size": 13302,
+    "files": [
+      {
+        "path": "Plugins/Duplicati.dll",
+        "sha256": "5f9fb4cc0f2df13897d834b1d17e21bc1e831dd3c141bc02bb5c8815bd2b2913"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Duplicati@1.1.1/*-bs1.40.8.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.1/Duplicati-1.1.1-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.1/Duplicati-1.1.1-bs1.44.1.zip",
+    "sha256": "76c5ae0cd5dcb022b8ba3bd3741e658d4b3286304e3e13ce488fb38aa1406a93",
+    "size": 13304,
+    "files": [
+      {
+        "path": "Plugins/Duplicati.dll",
+        "sha256": "f699a178235c8d0978537b6084639958df1bb7f4549881a768d057d8a7c1ed51"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Duplicati@1.1.1/*-bs1.44.1.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.2/Duplicati-1.1.2-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.2/Duplicati-1.1.2-bs1.40.8.zip",
+    "sha256": "44644652bc80cb368c6a38c5838b0543621a6cbee70837815419079c4a52a058",
+    "size": 15303,
+    "files": [
+      {
+        "path": "Plugins/Duplicati.dll",
+        "sha256": "22fa14dedf0a5f1996c8e6b03a9667ae66cdaef80d83fc3cb267dd25f2e9a6f8"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Duplicati@1.1.2/*-bs1.40.8.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.2/Duplicati-1.1.2-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.2/Duplicati-1.1.2-bs1.44.1.zip",
+    "sha256": "1b5d823567bb5b02a7e7beaeddd773a9d5aa1a1c38dbe3c8a463d47cd94d2dd3",
+    "size": 15306,
+    "files": [
+      {
+        "path": "Plugins/Duplicati.dll",
+        "sha256": "e79a2f689d92165dc9162408ed45dcbc2cd37686b9926e951d354d5d9add1933"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Duplicati@1.1.2/*-bs1.44.1.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Duplicati/releases/download/Release/Duplicati-1.0.0-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/Release/Duplicati-1.0.0-bs1.40.8.zip",
+    "sha256": "5ef699bebfafe0837552e2cf56cf42755fb1203edf21f1075c88c9970a1cf161",
+    "size": 10127,
+    "files": [
+      {
+        "path": "Plugins/Duplicati.dll",
+        "sha256": "f8e36f214b90ec40d12771f1bc8190dd214d83a2e766286594d55d05d3181056"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Duplicati@Release/*-bs1.40.8.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Duplicati/releases/download/Release/Duplicati-1.0.0-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/Release/Duplicati-1.0.0-bs1.44.1.zip",
+    "sha256": "0922758ee1c6be0a6405ebee7a5e41bb97ab18a60572c434d87a6d621a4abb7f",
+    "size": 10128,
+    "files": [
+      {
+        "path": "Plugins/Duplicati.dll",
+        "sha256": "1ce6f48ac05f451e0af3f5ea5269fea3d9357d03b7e5176d0501256d15f47cba"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Duplicati@Release/*-bs1.44.1.zip"
+  },
   "https://github.com/RyleeeeeUwU/Unicoder/releases/download/1.0.0/Unicoder-1.0.0-bs1.40.2-1.42.3.zip": {
     "downloadUrl": "https://github.com/RyleeeeeUwU/Unicoder/releases/download/1.0.0/Unicoder-1.0.0-bs1.40.2-1.42.3.zip",
     "sha256": "6444e38cfef35014dd3e63cec43921005c39f8b4cbc82dc0ca59dd3914852f37",
