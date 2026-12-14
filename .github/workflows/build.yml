@@ -22,6 +22,9 @@ concurrency:
   group: build-index
   cancel-in-progress: false
 
+env:
+  OUT: ${{ github.workspace }}/../build-branch
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -35,6 +38,16 @@ jobs:
       - run: dart pub get
       - run: dart analyze
 
+      - name: Check out the build branch
+        run: |
+          if git fetch --depth=1 origin build; then
+            git worktree add --detach "$OUT" FETCH_HEAD
+          else
+            git worktree add --orphan -b build "$OUT"
+          fi
+          mkdir -p cache
+          if [ -f "$OUT/cache/archives.json" ]; then cp "$OUT/cache/archives.json" cache/; fi
+
       - name: Build listing (pull request, nothing uploaded)
         if: github.event_name == 'pull_request'
         run: dart run bin/build.dart
@@ -47,11 +60,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Commit generated files
+      - name: Commit to the build branch
         if: github.event_name != 'pull_request'
         run: |
+          mkdir -p "$OUT/cache"
+          cp index.json "$OUT/index.json"
+          cp cache/archives.json "$OUT/cache/archives.json"
+          cd "$OUT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.json cache/archives.json
-          git diff --cached --quiet || git commit -m "Rebuild index.json"
-          git push
+          git diff --cached --quiet || git commit -m "Rebuild index.json from ${GITHUB_SHA::7}"
+          git push origin HEAD:build
