@@ -1,0 +1,50 @@
+name = "Unicoder"
+author = "Ryleeeee"
+summary = "Removes duplicate maps from CustomLevels, keeping one copy."
+github = "RyleeeeeUwU/Duplicati"
+
+[dependencies]
+BSIPA = "beatmods"
+BeatSaberMarkupLanguage = "beatmods"
+
+[[release]]
+tag = "1.1.2"
+asset = "*-bs1.44.1.zip"
+gameVersions = ["1.44.1"]
+
+[[release]]
+tag = "1.1.2"
+asset = "*-bs1.40.8.zip"
+gameVersions = ["1.40.8"]
+
+[[release]]
+tag = "1.1.1"
+asset = "*-bs1.44.1.zip"
+gameVersions = ["1.44.1"]
+
+[[release]]
+tag = "1.1.1"
+asset = "*-bs1.40.8.zip"
+gameVersions = ["1.40.8"]
+
+[[release]]
+tag = "1.1.0"
+asset = "*-bs1.42.0-1.44.1.zip"
+gameVersions = ["1.44.1"]
+
+[[release]]
+tag = "1.1.0"
+asset = "*-bs1.40.2-1.40.8.zip"
+gameVersions = ["1.40.8"]
+
+[[release]]
+tag = "Release"
+asset = "*-bs1.44.1.zip"
+gameVersions = ["1.44.1"]
+version = "1.0.0"
+
+[[release]]
+tag = "Release"
+asset = "*-bs1.40.8.zip"
+gameVersions = ["1.40.8"]
+version = "1.0.0"

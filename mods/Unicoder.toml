@@ -3,7 +3,6 @@ author = "Ryleeeee"
 summary = "Unicode, for Beat Saber! Adds support for unicode characters anywhere in the game"
 github = "RyleeeeeUwU/Unicoder"
 
-
 [[release]]
 tag = "1.0.0"
 asset = "*-bs1.40.2-1.42.3.zip"
