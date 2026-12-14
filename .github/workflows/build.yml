@@ -1,0 +1,57 @@
+name: Build index.json
+
+on:
+  pull_request:
+  push:
+    branches:
+      - mistress
+    paths:
+      - repository.toml
+      - mods/**
+      - bin/**
+      - lib/**
+      - pubspec.*
+      - .github/workflows/build.yml
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-index
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: dart-lang/setup-dart@v1
+        with:
+          sdk: 3.14.3
+
+      - run: dart pub get
+      - run: dart analyze
+
+      - name: Build listing (pull request, nothing uploaded)
+        if: github.event_name == 'pull_request'
+        run: dart run bin/build.dart
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Build listing and upload re-packaged DLLs
+        if: github.event_name != 'pull_request'
+        run: dart run bin/build.dart --publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit generated files
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json cache/archives.json
+          git diff --cached --quiet || git commit -m "Rebuild index.json"
+          git push

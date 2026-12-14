@@ -1,0 +1,59 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Encore repository settings (repository.toml)",
+  "description": "Metadata for the listing itself. `dart run bin/build.dart` combines it with mods/*.toml into index.json.\n\nFormat of the generated listing: https://encore.scoresaber.com/docs/modding/mod-repositories",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "owner"
+  ],
+  "x-taplo": {
+    "initKeys": [
+      "id",
+      "name",
+      "owner"
+    ]
+  },
+  "properties": {
+    "id": {
+      "description": "Unique id of this repository, in reverse-DNS form.",
+      "type": "string",
+      "minLength": 1,
+      "examples": [
+        "moe.lexedia.encore-pc-mods"
+      ]
+    },
+    "name": {
+      "description": "Name shown in Encore.",
+      "type": "string",
+      "minLength": 1
+    },
+    "owner": {
+      "description": "Who maintains the repository.",
+      "type": "string",
+      "minLength": 1
+    },
+    "contactUrl": {
+      "type": "string",
+      "pattern": "^https://",
+      "format": "uri",
+      "description": "Where users report problems with the repository (HTTPS)."
+    },
+    "infoUrl": {
+      "type": "string",
+      "pattern": "^https://",
+      "format": "uri",
+      "description": "Page describing the repository (HTTPS)."
+    },
+    "rehost": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$",
+      "examples": [
+        "Lexedia/Chromason"
+      ],
+      "description": "GitHub repository (`owner/name`) whose releases host bare-DLL releases after they're re-packaged as zips. Without it, a bare-DLL release fails the build."
+    }
+  }
+}

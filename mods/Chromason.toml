@@ -1,0 +1,49 @@
+name = "Chromason"
+author = "Lexedia"
+summary = "Walls off Chroma for your pretty eyes, but keep it fancy for other people to see :3"
+github = "Lexedia/Chromason"
+
+[dependencies]
+BSIPA = "beatmods"
+BeatSaberMarkupLanguage = "beatmods"
+SiraUtil = "beatmods"
+Heck = "beatmods"
+Chroma = "beatmods"
+
+[[release]]
+tag = "0.1.0"
+asset = "*-bs1.42.0-to-1.44.1-*.dll"
+gameVersions = ["1.44.1"]
+
+[release.dependencies]
+Chroma = "repo"
+Heck = "repo"
+
+[[release]]
+tag = "0.1.0"
+asset = "*-bs1.40.0-to-1.40.8-*.dll"
+gameVersions = ["1.40.8"]
+
+[[release]]
+tag = "0.0.3"
+asset = "*-bs1.42.0-to-1.44.1-*.dll"
+gameVersions = ["1.44.1"]
+
+[release.dependencies]
+Chroma = "repo"
+Heck = "repo"
+
+[[release]]
+tag = "0.0.3"
+asset = "*-bs1.40.0-to-1.40.8-*.dll"
+gameVersions = ["1.40.8"]
+
+[[release]]
+tag = "0.0.2"
+asset = "*-bs1.40.0-to-1.40.8-*.dll"
+gameVersions = ["1.40.8"]
+
+[[release]]
+tag = "0.0.1"
+asset = "*-bs1.40.0-to-1.40.8-*.dll"
+gameVersions = ["1.40.8"]

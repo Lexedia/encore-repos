@@ -1,0 +1,18 @@
+identity = "beatmods:Chroma"
+name = "Chroma"
+author = "Aeroluna"
+summary = "Colour customization for notes, lights, sabers and walls in maps."
+github = "Aeroluna/Heck"
+
+[dependencies]
+Heck = "repo"
+BSIPA = "beatmods"
+BeatSaberMarkupLanguage = "beatmods"
+CustomJSONData = "beatmods"
+SiraUtil = "beatmods"
+
+[[release]]
+tag = "v2026-11-25"
+version = "2.9.23"
+asset = "Chroma-*+1.44.1-*.zip"
+gameVersions = ["1.44.1"]

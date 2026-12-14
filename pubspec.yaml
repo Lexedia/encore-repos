@@ -1,0 +1,16 @@
+name: encore_repos
+description: Builds the Encore mod repository listing (index.json) from mods.toml.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  archive: ^4.7.1
+  crypto: ^3.0.8
+  http: ^1.7.0
+  tomly: ^1.0.0
+
+
+dev_dependencies:
+  lints: ^6.1.0

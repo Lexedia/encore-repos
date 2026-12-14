@@ -1,0 +1,7 @@
+[[schemas]]
+path = "schemas/repository.schema.json"
+include = ["repository.toml"]
+
+[[schemas]]
+path = "schemas/mod.schema.json"
+include = ["mods/*.toml"]

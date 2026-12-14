@@ -1,0 +1,17 @@
+identity = "beatmods:Heck"
+name = "Heck"
+author = "Aeroluna"
+summary = "Library for Aeroluna's mods."
+github = "Aeroluna/Heck"
+
+[dependencies]
+BSIPA = "beatmods"
+BeatSaberMarkupLanguage = "beatmods"
+CustomJSONData = "beatmods"
+SiraUtil = "beatmods"
+
+[[release]]
+tag = "v2026-11-25"
+version = "1.8.4"
+asset = "Heck-*+1.44.1-*.zip"
+gameVersions = ["1.44.1"]

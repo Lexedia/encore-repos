@@ -1,0 +1,70 @@
+name = "NotCounters"
+author = "NotNic182"
+summary = "Beat Saber mod that adds more counters and customizable heads up display. For PCVR Beat Saber 1.40.8 and 1.44.1"
+github = "NotNic182/NotCounters"
+
+[dependencies]
+BSIPA = "beatmods"
+BeatSaberMarkupLanguage = "beatmods"
+SiraUtil = "beatmods"
+
+[[release]]
+tag = "BS-1.44.1-v1.2.1"
+asset = "*-bs1.44.1.zip"
+gameVersions = ["1.44.1"]
+version = "1.2.1"
+
+[[release]]
+tag = "BS-1.40.8-v1.2.1"
+asset = "*-bs1.40.8.zip"
+gameVersions = ["1.40.8"]
+version = "1.2.1"
+
+[[release]]
+tag = "BS-1.44.1-v1.2.0"
+asset = "*-bs1.44.1.zip"
+gameVersions = ["1.44.1"]
+version = "1.2.0"
+
+[[release]]
+tag = "BS-1.40.8-v1.2.0"
+asset = "*-bs1.40.8.zip"
+gameVersions = ["1.40.8"]
+version = "1.2.0"
+
+[[release]]
+tag = "BS-1.44.1-v1.1.1"
+asset = "*-bs1.44.1.zip"
+gameVersions = ["1.44.1"]
+version = "1.1.1"
+
+[[release]]
+tag = "BS-1.40.8-v1.1.1"
+asset = "*-bs1.40.8.zip"
+gameVersions = ["1.40.8"]
+version = "1.1.1"
+
+[[release]]
+tag = "BS-1.44.1-v1.1.0"
+asset = "*-bs1.44.1.zip"
+gameVersions = ["1.44.1"]
+version = "1.1.0"
+
+[[release]]
+tag = "BS-1.40.8-v1.1.0"
+asset = "*-bs1.40.8.zip"
+gameVersions = ["1.40.8"]
+version = "1.1.0"
+
+[[release]]
+tag = "BS-1.40.8"
+asset = "*-bs1.40.8.zip"
+gameVersions = ["1.40.8"]
+version = "1.0.0"
+
+[[release]]
+tag = "BS-1.44.1"
+asset = "*-bs1.44.1.zip"
+gameVersions = ["1.44.1"]
+version = "1.0.0"
+

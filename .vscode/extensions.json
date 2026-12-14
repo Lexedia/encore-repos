@@ -1,0 +1,4 @@
+{
+    "recommendations": ["tombi-toml.tombi", "dart-code.dart-code"],
+    "unwantedRecommendations": ["tamasfe.even-better-toml"]
+}
