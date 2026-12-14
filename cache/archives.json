@@ -1,0 +1,394 @@
+{
+  "https://github.com/Aeroluna/Heck/releases/download/v2026-11-25/Chroma-2.9.23%2B1.44.1-bs1.44.1-4716c4d.zip": {
+    "downloadUrl": "https://github.com/Aeroluna/Heck/releases/download/v2026-11-25/Chroma-2.9.23%2B1.44.1-bs1.44.1-4716c4d.zip",
+    "sha256": "9259c201dcc33b8c8fee8ad8df848c0b2eae9d2330ad24b22076be4259623140",
+    "size": 147137,
+    "files": [
+      {
+        "path": "Plugins/Chroma.dll",
+        "sha256": "9314799cca5ecc4271bea1dd11b55aa838a400edcd8cd5c92708c4a1acc41f9a"
+      }
+    ],
+    "resolvedFrom": "Aeroluna/Heck@v2026-11-25/Chroma-*+1.44.1-*.zip"
+  },
+  "https://github.com/Aeroluna/Heck/releases/download/v2026-11-25/Heck-1.8.4%2B1.44.1-bs1.44.1-4716c4d.zip": {
+    "downloadUrl": "https://github.com/Aeroluna/Heck/releases/download/v2026-11-25/Heck-1.8.4%2B1.44.1-bs1.44.1-4716c4d.zip",
+    "sha256": "d185ff7e255b612b61d309540a166522fc1df1b7f8dfc2addec9bc514fbbdd8c",
+    "size": 79694,
+    "files": [
+      {
+        "path": "Plugins/Heck.dll",
+        "sha256": "c06e5f28acaf3f2835c70eef25ccef6a88016ba714c5635866a1353fdc630755"
+      }
+    ],
+    "resolvedFrom": "Aeroluna/Heck@v2026-11-25/Heck-*+1.44.1-*.zip"
+  },
+  "https://github.com/Lexedia/Chromason/releases/download/0.0.1/Chromason-v0.0.1-bs1.40.0-to-1.40.8-cf7968f.dll": {
+    "downloadUrl": "https://github.com/Lexedia/encore-repos/releases/download/Chromason-0.0.1/Chromason-v0.0.1-bs1.40.0-to-1.40.8-cf7968f.zip",
+    "sha256": "96d054bb7b546e11ab8913fa75e436cd183a6b63c02cecbc9bc4336c6594ce3d",
+    "size": 86668,
+    "files": [
+      {
+        "path": "Plugins/Chromason.dll",
+        "sha256": "3eda354c1199171bbcf56b6e4b8f8adcf851e760bdad1edee087f794532235ec"
+      }
+    ],
+    "rehost": {
+      "repo": "Lexedia/encore-repos",
+      "tag": "Chromason-0.0.1",
+      "asset": "Chromason-v0.0.1-bs1.40.0-to-1.40.8-cf7968f.zip",
+      "pluginPath": "Plugins/Chromason.dll",
+      "sourceSha256": "3eda354c1199171bbcf56b6e4b8f8adcf851e760bdad1edee087f794532235ec",
+      "published": true
+    },
+    "resolvedFrom": "Lexedia/Chromason@0.0.1/*-bs1.40.0-to-1.40.8-*.dll"
+  },
+  "https://github.com/Lexedia/Chromason/releases/download/0.0.2/Chromason-v0.0.1-bs1.40.0-to-1.40.8-5b6aa56.dll": {
+    "downloadUrl": "https://github.com/Lexedia/encore-repos/releases/download/Chromason-0.0.2/Chromason-v0.0.1-bs1.40.0-to-1.40.8-5b6aa56.zip",
+    "sha256": "cc60ba2dd7e74f0838ffa6d768a8e09dfe37e2fedb8f8d221a5a3b341f03921a",
+    "size": 92300,
+    "files": [
+      {
+        "path": "Plugins/Chromason.dll",
+        "sha256": "c91e2a4bedb1c1aeb73d517d033757953ccbaf1ddb42588ea6efcbff8e861aaa"
+      }
+    ],
+    "rehost": {
+      "repo": "Lexedia/encore-repos",
+      "tag": "Chromason-0.0.2",
+      "asset": "Chromason-v0.0.1-bs1.40.0-to-1.40.8-5b6aa56.zip",
+      "pluginPath": "Plugins/Chromason.dll",
+      "sourceSha256": "c91e2a4bedb1c1aeb73d517d033757953ccbaf1ddb42588ea6efcbff8e861aaa",
+      "published": true
+    },
+    "resolvedFrom": "Lexedia/Chromason@0.0.2/*-bs1.40.0-to-1.40.8-*.dll"
+  },
+  "https://github.com/Lexedia/Chromason/releases/download/0.0.3/Chromason-v0.0.1-bs1.40.0-to-1.40.8-342f1c1.dll": {
+    "downloadUrl": "https://github.com/Lexedia/encore-repos/releases/download/Chromason-0.0.3/Chromason-v0.0.1-bs1.40.0-to-1.40.8-342f1c1.zip",
+    "sha256": "365abc7823e713048605a929adf4e3afd1f5f7e16f05162dd095b2b1f7747f9f",
+    "size": 96396,
+    "files": [
+      {
+        "path": "Plugins/Chromason.dll",
+        "sha256": "870a8ab7a3fcd3329aee4e37dfd7b7746b42b5a3749b450b9d9d5334a4cb8142"
+      }
+    ],
+    "rehost": {
+      "repo": "Lexedia/encore-repos",
+      "tag": "Chromason-0.0.3",
+      "asset": "Chromason-v0.0.1-bs1.40.0-to-1.40.8-342f1c1.zip",
+      "pluginPath": "Plugins/Chromason.dll",
+      "sourceSha256": "870a8ab7a3fcd3329aee4e37dfd7b7746b42b5a3749b450b9d9d5334a4cb8142",
+      "published": true
+    },
+    "resolvedFrom": "Lexedia/Chromason@0.0.3/*-bs1.40.0-to-1.40.8-*.dll"
+  },
+  "https://github.com/Lexedia/Chromason/releases/download/0.0.3/Chromason-v0.0.1-bs1.42.0-to-1.44.1-342f1c1.dll": {
+    "downloadUrl": "https://github.com/Lexedia/encore-repos/releases/download/Chromason-0.0.3/Chromason-v0.0.1-bs1.42.0-to-1.44.1-342f1c1.zip",
+    "sha256": "0d06e895fab8efaa52790da1b943d03cfb96e95d008fb605050b9ec083486ec8",
+    "size": 95372,
+    "files": [
+      {
+        "path": "Plugins/Chromason.dll",
+        "sha256": "2de79ce88c517e1ad9d28bf6f99c164f5502596f32f6e1ce12bf2402347ec940"
+      }
+    ],
+    "rehost": {
+      "repo": "Lexedia/encore-repos",
+      "tag": "Chromason-0.0.3",
+      "asset": "Chromason-v0.0.1-bs1.42.0-to-1.44.1-342f1c1.zip",
+      "pluginPath": "Plugins/Chromason.dll",
+      "sourceSha256": "2de79ce88c517e1ad9d28bf6f99c164f5502596f32f6e1ce12bf2402347ec940",
+      "published": true
+    },
+    "resolvedFrom": "Lexedia/Chromason@0.0.3/*-bs1.42.0-to-1.44.1-*.dll"
+  },
+  "https://github.com/Lexedia/Chromason/releases/download/0.1.0/Chromason-v0.1.0-bs1.40.0-to-1.40.8-a0f8d2f.dll": {
+    "downloadUrl": "https://github.com/Lexedia/encore-repos/releases/download/Chromason-0.1.0/Chromason-v0.1.0-bs1.40.0-to-1.40.8-a0f8d2f.zip",
+    "sha256": "e9d02dfb1f8b687f81d91e8314cd285d52b3105fec7c0502c06ae1668ef9f196",
+    "size": 99468,
+    "files": [
+      {
+        "path": "Plugins/Chromason.dll",
+        "sha256": "fa626471abb621ee606f996b9d495f64e427e703447ec3688e6b0375f3160ea4"
+      }
+    ],
+    "rehost": {
+      "repo": "Lexedia/encore-repos",
+      "tag": "Chromason-0.1.0",
+      "asset": "Chromason-v0.1.0-bs1.40.0-to-1.40.8-a0f8d2f.zip",
+      "pluginPath": "Plugins/Chromason.dll",
+      "sourceSha256": "fa626471abb621ee606f996b9d495f64e427e703447ec3688e6b0375f3160ea4",
+      "published": true
+    },
+    "resolvedFrom": "Lexedia/Chromason@0.1.0/*-bs1.40.0-to-1.40.8-*.dll"
+  },
+  "https://github.com/Lexedia/Chromason/releases/download/0.1.0/Chromason-v0.1.0-bs1.42.0-to-1.44.1-a0f8d2f.dll": {
+    "downloadUrl": "https://github.com/Lexedia/encore-repos/releases/download/Chromason-0.1.0/Chromason-v0.1.0-bs1.42.0-to-1.44.1-a0f8d2f.zip",
+    "sha256": "62629900b2ae7d3d45caec9e6edb2b7d1f5893b8773f32a57a96333f0da36aed",
+    "size": 97932,
+    "files": [
+      {
+        "path": "Plugins/Chromason.dll",
+        "sha256": "2e1509cbd51f51794ca80507e157df685e60430498d10e9bc1a7c5a691fd7a8c"
+      }
+    ],
+    "rehost": {
+      "repo": "Lexedia/encore-repos",
+      "tag": "Chromason-0.1.0",
+      "asset": "Chromason-v0.1.0-bs1.42.0-to-1.44.1-a0f8d2f.zip",
+      "pluginPath": "Plugins/Chromason.dll",
+      "sourceSha256": "2e1509cbd51f51794ca80507e157df685e60430498d10e9bc1a7c5a691fd7a8c",
+      "published": true
+    },
+    "resolvedFrom": "Lexedia/Chromason@0.1.0/*-bs1.42.0-to-1.44.1-*.dll"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.1.0/NotCounters-1.1.0-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.1.0/NotCounters-1.1.0-bs1.40.8.zip",
+    "sha256": "cea089bcd70916268c112110bdc7069769c6fcf46832367299fca6ab3c2e8130",
+    "size": 281242,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "172bb1f60fa2cbf977d814fe89d6da04ac60721386cc4a7a7fe5a2737c443334"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.40.8-v1.1.0/*-bs1.40.8.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.1.1/NotCounters-1.1.1-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.1.1/NotCounters-1.1.1-bs1.40.8.zip",
+    "sha256": "157c63389f5912a79043d95fee3e3090090581b16efab248007a878860eeefdd",
+    "size": 281788,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "fd474853675fc102df2d99c0fac11bec46ed2dccc0bca70f45d1ac060649b256"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.40.8-v1.1.1/*-bs1.40.8.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.2.0/NotCounters-1.2.0-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.2.0/NotCounters-1.2.0-bs1.40.8.zip",
+    "sha256": "923fa2d03ec45d2ea1201a9e4a98b14b05557a2ca8976cae65311fc98e091e7b",
+    "size": 288460,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "d136f63b52e9ce59ebf2c6ab36d2beeafd47522a7b8d962edf590835ff778b13"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.40.8-v1.2.0/*-bs1.40.8.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.2.1/NotCounters-1.2.1-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.2.1/NotCounters-1.2.1-bs1.40.8.zip",
+    "sha256": "528b2cd98e98555d4a4f711f04c82afe2da5d383764c428fbf81475afeddc006",
+    "size": 288721,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "c3483a78946ab5bcfbdbd1caf326d1d0bf6d131d0eaa91d685593afd4e8aeb36"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.40.8-v1.2.1/*-bs1.40.8.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8/NotCounters-1.0.0-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8/NotCounters-1.0.0-bs1.40.8.zip",
+    "sha256": "d886d7047aa137098e4425f9f66193eef1ffea193577f29c7f6280240dfabbdd",
+    "size": 280688,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "55142032398096745a0f88c8cd658a1a7cf35f28c3eaf83eb16c23956029dde4"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.40.8/*-bs1.40.8.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1-v1.1.0/NotCounters-1.1.0-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1-v1.1.0/NotCounters-1.1.0-bs1.44.1.zip",
+    "sha256": "7136f0f39734469ebaf9a20e9614cffae5d719e3e7e99a9ec31f9d0b7f0088f3",
+    "size": 281185,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "53f1d708e4d4b25440f53175830720b47611f0eb388fdd28612f122e99e883fc"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.44.1-v1.1.0/*-bs1.44.1.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1-v1.1.1/NotCounters-1.1.1-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1-v1.1.1/NotCounters-1.1.1-bs1.44.1.zip",
+    "sha256": "242d240c3a3b4615d6cf1d7831eac7f57a32e61de2008c5b346da977f5d30bcf",
+    "size": 281821,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "bc43ed4ed50e6202176b9da39cfcdb9257affd2e176d897aea3afa30c04a5c57"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.44.1-v1.1.1/*-bs1.44.1.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1-v1.2.0/NotCounters-1.2.0-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1-v1.2.0/NotCounters-1.2.0-bs1.44.1.zip",
+    "sha256": "4db7a1efd964fb830cb6b499af06c968c10c607f15d0b0b28b5e8b02c9637cb9",
+    "size": 288636,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "84af0e4073efd6fba2a0ed3b474df017b2088b9e7198fca6b1a081db35e6f386"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.44.1-v1.2.0/*-bs1.44.1.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1-v1.2.1/NotCounters-1.2.1-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1-v1.2.1/NotCounters-1.2.1-bs1.44.1.zip",
+    "sha256": "b8fba291f2df4f772236e2358ce14482ff3e9f3b9b00c738c455e6c43622dbc3",
+    "size": 288825,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "67d2fc2582e87f7fc675b3504d947c5be8b3bf9d48a3d4e263cbf009067c837d"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.44.1-v1.2.1/*-bs1.44.1.zip"
+  },
+  "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1/NotCounters-1.0.0-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.44.1/NotCounters-1.0.0-bs1.44.1.zip",
+    "sha256": "ab53e6edc099ea50722deb31d7e0235513dc0a8b3b957548a29c7cde528ed794",
+    "size": 280595,
+    "files": [
+      {
+        "path": "Plugins/NotCounters.dll",
+        "sha256": "ac429ace362d2c2bee8b821524b0ab55e345ca310257d59f9f1fdfb9c1939230"
+      }
+    ],
+    "resolvedFrom": "NotNic182/NotCounters@BS-1.44.1/*-bs1.44.1.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Unicoder/releases/download/1.0.0/Unicoder-1.0.0-bs1.40.2-1.42.3.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Unicoder/releases/download/1.0.0/Unicoder-1.0.0-bs1.40.2-1.42.3.zip",
+    "sha256": "6444e38cfef35014dd3e63cec43921005c39f8b4cbc82dc0ca59dd3914852f37",
+    "size": 18718,
+    "files": [
+      {
+        "path": "Plugins/Unicoder.dll",
+        "sha256": "9b087438226d24d2786613eff188bbfc3ed9a3f732ad72a6f75b9acfc6f16b5a"
+      },
+      {
+        "path": "Plugins/Unicoder.pdb",
+        "sha256": "38a63ddabf14bfc6ddf03a203907f4df330680f82e0dcb31f7564002be82ec63"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Unicoder@1.0.0/*-bs1.40.2-1.42.3.zip"
+  },
+  "https://github.com/RyleeeeeUwU/Unicoder/releases/download/1.0.0/Unicoder-1.0.0-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/RyleeeeeUwU/Unicoder/releases/download/1.0.0/Unicoder-1.0.0-bs1.44.1.zip",
+    "sha256": "d52a10edeefcff2dfd1bda8974454c9d7a252db090d459d2dbb229b00473ab1b",
+    "size": 18719,
+    "files": [
+      {
+        "path": "Plugins/Unicoder.dll",
+        "sha256": "6ac23510cb8c3c889f0666e4752e2c1866b4c115a95d3bb4f4d1313773006686"
+      },
+      {
+        "path": "Plugins/Unicoder.pdb",
+        "sha256": "38a63ddabf14bfc6ddf03a203907f4df330680f82e0dcb31f7564002be82ec63"
+      }
+    ],
+    "resolvedFrom": "RyleeeeeUwU/Unicoder@1.0.0/*-bs1.44.1.zip"
+  },
+  "https://github.com/SieR-VR/AdvancedPractice/releases/download/v0.3.0/AdvancedPractice-0.3.0-bs1.40.8.zip": {
+    "downloadUrl": "https://github.com/SieR-VR/AdvancedPractice/releases/download/v0.3.0/AdvancedPractice-0.3.0-bs1.40.8.zip",
+    "sha256": "6e74852d4c0579ad7a9cd804d716dbb7cf24f24a11822574edd1491998f95352",
+    "size": 52219,
+    "files": [
+      {
+        "path": "Plugins/AdvancedPractice.dll",
+        "sha256": "1d1a931ab73a539baa41cf09860575db250fa0e0fbd380f925c7448c9ceb04f4"
+      },
+      {
+        "path": "Plugins/AdvancedPractice.pdb",
+        "sha256": "456790c552a93dbbd65ddf7023690b424c10b9444ef3361293fb5a19b882643e"
+      }
+    ],
+    "resolvedFrom": "SieR-VR/AdvancedPractice@v0.3.0/*-bs1.40.8.zip"
+  },
+  "https://github.com/SieR-VR/AdvancedPractice/releases/download/v0.3.0/AdvancedPractice-0.3.0-bs1.44.1.zip": {
+    "downloadUrl": "https://github.com/SieR-VR/AdvancedPractice/releases/download/v0.3.0/AdvancedPractice-0.3.0-bs1.44.1.zip",
+    "sha256": "b6a471d9476bdbc07f44284337740ce5bd7ccaaf88ef51466fad836d188b988d",
+    "size": 52587,
+    "files": [
+      {
+        "path": "Plugins/AdvancedPractice.dll",
+        "sha256": "f032406cd1b2e3c67385cfbce785b5939054386fe1b2ce2385561eb868bf339b"
+      },
+      {
+        "path": "Plugins/AdvancedPractice.pdb",
+        "sha256": "7170f1c81dbc68de0a9d2fa73f2a3a36e5265c3aea8eba846a1dc363e34d47fa"
+      }
+    ],
+    "resolvedFrom": "SieR-VR/AdvancedPractice@v0.3.0/*-bs1.44.1.zip"
+  },
+  "https://github.com/kalbuus/BeatLocator/releases/download/v0.0.1-Alpha/BeatLocator-1.40.2-1.40.8.zip": {
+    "downloadUrl": "https://github.com/kalbuus/BeatLocator/releases/download/v0.0.1-Alpha/BeatLocator-1.40.2-1.40.8.zip",
+    "sha256": "e8dd74927727e2136c25dbe8186e6979851d5bfea103c49bb535b02262c3c137",
+    "size": 145845,
+    "files": [
+      {
+        "path": "Plugins/BeatLocator.dll",
+        "sha256": "11a5c05ad9bc87f005224f38e4b75ec86643f4a6b88fa04b90d00ea36790f61e"
+      },
+      {
+        "path": "Plugins/BeatLocator.pdb",
+        "sha256": "e829662fe6bc77a3fd429a99316f4ca7dc83c3ae5056e1fa1398df0d5546ff59"
+      }
+    ],
+    "resolvedFrom": "kalbuus/BeatLocator@v0.0.1-Alpha/*-1.40.2-1.40.8.zip"
+  },
+  "https://github.com/kalbuus/BeatLocator/releases/download/v0.1.0/BeatLocator-1.40.2-1.40.8.zip": {
+    "downloadUrl": "https://github.com/kalbuus/BeatLocator/releases/download/v0.1.0/BeatLocator-1.40.2-1.40.8.zip",
+    "sha256": "c8da0b95e02bcfca8f75fdbe94a2d4f43e61f884c3097fa1ae9733e75e6cb150",
+    "size": 2491556,
+    "files": [
+      {
+        "path": "Plugins/BeatLocator.dll",
+        "sha256": "57ff569ef69a4814e32071deb63cf93310d42f391bb0f368b567b67e31f2ca9a"
+      },
+      {
+        "path": "Plugins/BeatLocator.pdb",
+        "sha256": "7caeca14bda5bee10abb1669b607bf5642b8c6c15b510c70013208380ff61d27"
+      }
+    ],
+    "resolvedFrom": "kalbuus/BeatLocator@v0.1.0/*-1.40.2-1.40.8.zip"
+  },
+  "https://github.com/kalbuus/BeatLocator/releases/download/v0.1.1/BeatLocator-1.40.2-1.40.8.zip": {
+    "downloadUrl": "https://github.com/kalbuus/BeatLocator/releases/download/v0.1.1/BeatLocator-1.40.2-1.40.8.zip",
+    "sha256": "32a94ee89c4d7750b5e6b5f226252f86ea26e19d161c48ace0016575ea838950",
+    "size": 2510801,
+    "files": [
+      {
+        "path": "Plugins/BeatLocator.dll",
+        "sha256": "fbf451041c4c25faee5234241207e527862b364758acb2b75e32232122c749fd"
+      },
+      {
+        "path": "Plugins/BeatLocator.pdb",
+        "sha256": "1c90298881f496a7da02fbee9cb6c3848f78e78cacfb6527c15cd112bc224d64"
+      }
+    ],
+    "resolvedFrom": "kalbuus/BeatLocator@v0.1.1/*-1.40.2-1.40.8.zip"
+  },
+  "https://github.com/kalbuus/BeatLocator/releases/download/v0.1.2/BeatLocator-1.40.2-1.40.8.zip": {
+    "downloadUrl": "https://github.com/kalbuus/BeatLocator/releases/download/v0.1.2/BeatLocator-1.40.2-1.40.8.zip",
+    "sha256": "560d8f724c4017e7c0f29cb1ccfa2678919f7c441c9505e7b155ae2b4647eb57",
+    "size": 2513236,
+    "files": [
+      {
+        "path": "Plugins/BeatLocator.dll",
+        "sha256": "855487b94225b09166d76fd3289b0b72005877da8433e298d17d5611be873b3b"
+      },
+      {
+        "path": "Plugins/BeatLocator.pdb",
+        "sha256": "f6855dae76ec9451526cd0a947d8f526f15a128890929cd7e89aa39f9811add3"
+      }
+    ],
+    "resolvedFrom": "kalbuus/BeatLocator@v0.1.2/*-1.40.2-1.40.8.zip"
+  }
+}
