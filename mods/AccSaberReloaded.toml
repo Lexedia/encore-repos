@@ -4,11 +4,11 @@ github = "not-dexter/accsaber-reloaded-plugin"
 summary = "Plugin for the AccSaber Reloaded leaderboards"
 
 [[release]]
-tag = "v1.2.3"
+tag = "v1.2.2"
 asset = "1.42.0.zip"
 gameVersions = ["1.44.1"]
 
 [[release]]
-tag = "v1.2.3"
+tag = "v1.2.2"
 asset = "1.40.8.zip"
 gameVersions = ["1.40.8"]
