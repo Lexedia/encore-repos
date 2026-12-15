@@ -364,7 +364,7 @@
       "id": "Chromason",
       "name": "Chromason",
       "summary": "Walls off Chroma for your pretty eyes, but keep it fancy for other people to see :3",
-      "category": "lightning",
+      "category": "lighting",
       "author": "Lexedia",
       "sourceUrl": "https://github.com/Lexedia/Chromason",
       "issuesUrl": "https://github.com/Lexedia/Chromason/issues",
@@ -533,6 +533,49 @@
               "hash": {
                 "algorithm": "sha256",
                 "value": "3eda354c1199171bbcf56b6e4b8f8adcf851e760bdad1edee087f794532235ec"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CountersPlus",
+      "name": "Counters+",
+      "summary": "A combination of widely-used counters, all configurable in one Beat Saber mod.",
+      "description": "# CountersPlus\nA combination of widely-used counters, all configurable in one Beat Saber mod.\n\n## What is this?\n**Counters+** (also known as CountersPlus) is a powerful UI Enhancement mod for the popular VR rhythm game Beat Saber. It features a variety of different counters that track varying statistics, all bundled into one core system.\n\nCounters+ also boasts a large amount of configuration, all available from a custom made settings menu.\n\n## Installation\nTo install Counters+, simply use a Beat Saber mod manager such as [ModAssistant](https://github.com/Assistant/ModAssistant). This will ensure that any dependencies are installed along with Counters+. If you like to do things manually, download Counters+ from [BeatMods](https://beatmods.com), and drag and drop the containing `Plugins` folder into your Beat Saber directory.\n\nIf you want to get access to any potential Hotfix or Prelease/Beta builds Counters+ has to offer, simply watch the repository, and grab the latest release in the [Releases page](https://github.com/Caeden117/CountersPlus/releases).\n\n## Available Counters\n|Counter|Version Added|Description|\n|-|-|-|\n|***Progress***|`1.0.0`|Overwrites the in-game counter with the original we all know and love!|\n|***Score***|`1.0.0`|Also overwrites with the original Score counter!|\n|***Missed***|`1.0.0`|Counts missed notes in a song.|\n|***Notes***|`1.0.0`|Notes hit over notes in total. Now in percentages!|\n|***Speed***|`1.1.0`|*\"Speed, motherfucker, do you speak it?\"* Displays how fast your arms are swinging!|\n|***Cut***|`1.1.0`|Displays the average cut score (Anywhere from 0-110), so you can see how well you are hitting those notes!|\n|***Spinometer***|`1.4.1`|Displays angular velocity of your sabers. Can you beat 3600 degrees per second?|\n|***Personal Best***|`1.5.5`|Displays your high score in a map, and changes color depending on how close you are to beating it!|\n|***Notes Left***|`1.5.8`|Notes Left counter has now been merged into Counters+. It's pretty self explanatory.|\n|***Fail***|`1.5.8`|Display how many times you've failed across every song, or how many times you've restarted the same song!|\n\n### Custom Counters\nCounters+ also supports the addition of Custom Counters. Other mods can input their counters into the Counters+ system and allow the user to edit the position through the Counters+ UI.\n\n#### Want to make some?\nSee the [Counters+ Wiki page on developing your own Custom Counters](https://github.com/Caeden117/CountersPlus/wiki/For-Developers).\n\n## Configuration and Documentation\nIf you'd like to see documentation on the various Counters and settings Counters+ has to offer, please visit the [Counters+ Wiki](https://github.com/Caeden117/CountersPlus/wiki).\n",
+      "category": "ui",
+      "author": "Riley Prince",
+      "sourceUrl": "https://github.com/NuggoDEV/CountersPlus",
+      "issuesUrl": "https://github.com/NuggoDEV/CountersPlus/issues",
+      "versions": [
+        {
+          "version": "2.3.12",
+          "gameVersions": [],
+          "downloadUrl": "https://github.com/NuggoDEV/CountersPlus/releases/download/2.3.12/Counters%2B.v2.3.12.zip",
+          "fileSizeBytes": 1260140,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "aea3a1fe0b3f3d7bac4246defe380565e2eaf0716abf545e756bc9c2908400ed"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96",
+            "beatmods:130"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Counters+.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "38bf9c548eff788c902daf18f0a4ae0d23cc6dce6d1c781aeba4365f46657b64"
+              }
+            },
+            {
+              "path": "Plugins/Counters+.pdb",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "403ba8858a17f018e54dd734e362de87c7eb1adfbed2fb0976f14f28f5cbd49f"
               }
             }
           ]
@@ -782,6 +825,41 @@
               "hash": {
                 "algorithm": "sha256",
                 "value": "c06e5f28acaf3f2835c70eef25ccef6a88016ba714c5635866a1353fdc630755"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ModsTabSorter",
+      "name": "ModsTabSorter",
+      "summary": "This Beat Saber plugin allows you to customize and save the display order of the items in the MODS tab on the left side of the song selection menu.",
+      "category": "ui",
+      "author": "rynan4818",
+      "sourceUrl": "https://github.com/rynan4818/ModsTabSorter",
+      "issuesUrl": "https://github.com/rynan4818/ModsTabSorter/issues",
+      "versions": [
+        {
+          "version": "0.1.2",
+          "gameVersions": [],
+          "downloadUrl": "https://github.com/rynan4818/ModsTabSorter/releases/download/v0.1.2/ModsTabSorter-0.1.2-bs1.37.4-b9fdf8c.zip",
+          "fileSizeBytes": 9877,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "a3403a7b0c6c67ecf6ed478575bfca8e4dfb58ad79baa3d7220272ec0240e1cf"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:130",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/ModsTabSorter.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "12f8e24364322b89966a2fa00755cfc91eea8f2d172a6b7dae0237b35dccf9f0"
               }
             }
           ]

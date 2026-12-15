@@ -275,6 +275,22 @@
     ],
     "resolvedFrom": "NotNic182/NotCounters@BS-1.44.1/*-bs1.44.1.zip"
   },
+  "https://github.com/NuggoDEV/CountersPlus/releases/download/2.3.12/Counters%2B.v2.3.12.zip": {
+    "downloadUrl": "https://github.com/NuggoDEV/CountersPlus/releases/download/2.3.12/Counters%2B.v2.3.12.zip",
+    "sha256": "aea3a1fe0b3f3d7bac4246defe380565e2eaf0716abf545e756bc9c2908400ed",
+    "size": 1260140,
+    "files": [
+      {
+        "path": "Plugins/Counters+.dll",
+        "sha256": "38bf9c548eff788c902daf18f0a4ae0d23cc6dce6d1c781aeba4365f46657b64"
+      },
+      {
+        "path": "Plugins/Counters+.pdb",
+        "sha256": "403ba8858a17f018e54dd734e362de87c7eb1adfbed2fb0976f14f28f5cbd49f"
+      }
+    ],
+    "resolvedFrom": "NuggoDEV/CountersPlus@2.3.12/Counters+.v2.3.12.zip"
+  },
   "https://github.com/Reezonate/ReeCamera/releases/download/v0.0.5/ReeCamera.1.37.5-1.40.8.zip": {
     "downloadUrl": "https://github.com/Reezonate/ReeCamera/releases/download/v0.0.5/ReeCamera.1.37.5-1.40.8.zip",
     "sha256": "dc58bd4ed242a40c3b762339606cc958d6a9418c89df6759b51b1bf3890d0a35",
@@ -570,5 +586,17 @@
       }
     ],
     "resolvedFrom": "not-dexter/accsaber-reloaded-plugin@v1.2.2/1.42.0.zip"
+  },
+  "https://github.com/rynan4818/ModsTabSorter/releases/download/v0.1.2/ModsTabSorter-0.1.2-bs1.37.4-b9fdf8c.zip": {
+    "downloadUrl": "https://github.com/rynan4818/ModsTabSorter/releases/download/v0.1.2/ModsTabSorter-0.1.2-bs1.37.4-b9fdf8c.zip",
+    "sha256": "a3403a7b0c6c67ecf6ed478575bfca8e4dfb58ad79baa3d7220272ec0240e1cf",
+    "size": 9877,
+    "files": [
+      {
+        "path": "Plugins/ModsTabSorter.dll",
+        "sha256": "12f8e24364322b89966a2fa00755cfc91eea8f2d172a6b7dae0237b35dccf9f0"
+      }
+    ],
+    "resolvedFrom": "rynan4818/ModsTabSorter@v0.1.2/*-bs1.37.4-*.zip"
   }
 }
