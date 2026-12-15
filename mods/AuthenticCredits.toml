@@ -12,3 +12,4 @@ SongCore = "beatmods"
 [[release]]
 asset = "AuthenticCredits_1.0.0.zip"
 tag = "v1.0.0"
+gameVersions = ["1.40.8", "1.44.1"]

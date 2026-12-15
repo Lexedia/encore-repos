@@ -12,3 +12,4 @@ BeatSaberMarkupLanguage = "beatmods"
 [[release]]
 tag = "v0.1.2"
 asset = "*-bs1.37.4-*.zip"
+gameVersions = ["1.40.8", "1.44.1"]
