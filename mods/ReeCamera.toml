@@ -1,6 +1,7 @@
 name = "ReeCamera"
 author = "Reezonate"
 github = "Reezonate/ReeCamera"
+category = "essential"
 
 [dependencies]
 BSIPA = "beatmods"

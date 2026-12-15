@@ -2,6 +2,7 @@ name = "AccSaberReloaded"
 author = "Dexter"
 github = "not-dexter/accsaber-reloaded-plugin"
 summary = "Plugin for the AccSaber Reloaded leaderboards"
+category = "leaderboards"
 
 [[release]]
 tag = "v1.2.2"

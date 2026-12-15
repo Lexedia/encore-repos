@@ -2,6 +2,7 @@ name = "AdvancedPractice"
 author = "SieR-VR"
 summary = "Beat-based practice start, BPM speed and NJS controls."
 github = "SieR-VR/AdvancedPractice"
+category = "practice"
 
 [dependencies]
 BSIPA = "beatmods"
