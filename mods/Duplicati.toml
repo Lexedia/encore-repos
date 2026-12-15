@@ -2,7 +2,7 @@ name = "Duplicati"
 author = "Ryleeeee"
 summary = "Removes duplicate maps from CustomLevels, keeping one copy."
 github = "RyleeeeeUwU/Duplicati"
-category = "tools"
+category = "Tools"
 
 [dependencies]
 BSIPA = "beatmods"
