@@ -1,0 +1,17 @@
+name = "ReeCamera"
+author = "Reezonate"
+github = "Reezonate/ReeCamera"
+
+[dependencies]
+BSIPA = "beatmods"
+CameraUtils = "beatmods"
+
+[[release]]
+tag = "v0.0.5"
+asset = "*1.42.0.zip"
+gameVersions = ["1.44.1"]
+
+[[release]]
+tag = "v0.0.5"
+asset = "*.1.37.5-1.40.8.zip"
+gameVersions = ["1.44.1"]

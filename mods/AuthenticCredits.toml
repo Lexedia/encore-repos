@@ -1,0 +1,13 @@
+name = "AuthenticCredits"
+author = "Pink"
+summary = "A mod that adds in level creator/lighter credits for OST/DLC levels."
+github = "ModdingPink/AuthenticCredits"
+
+[dependencies]
+BSIPA = "beatmods"
+SiraUtil = "beatmods"
+SongCore = "beatmods"
+
+[[release]]
+asset = "AuthenticCredits_1.0.0.zip"
+tag = "v1.0.0"
