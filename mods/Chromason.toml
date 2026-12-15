@@ -2,7 +2,7 @@ name = "Chromason"
 author = "Lexedia"
 summary = "Walls off Chroma for your pretty eyes, but keep it fancy for other people to see :3"
 github = "Lexedia/Chromason"
-category = "lightning"
+category = "lighting"
 
 [dependencies]
 BSIPA = "beatmods"
