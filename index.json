@@ -7,6 +7,60 @@
   "infoUrl": "https://github.com/Lexedia/encore-repos",
   "packages": [
     {
+      "id": "AccSaberReloaded",
+      "name": "AccSaberReloaded",
+      "summary": "Plugin for the AccSaber Reloaded leaderboards",
+      "author": "Dexter",
+      "sourceUrl": "https://github.com/not-dexter/accsaber-reloaded-plugin",
+      "issuesUrl": "https://github.com/not-dexter/accsaber-reloaded-plugin/issues",
+      "versions": [
+        {
+          "version": "1.2.2",
+          "gameVersions": [
+            "1.44.1"
+          ],
+          "downloadUrl": "https://github.com/not-dexter/accsaber-reloaded-plugin/releases/download/v1.2.2/1.42.0.zip",
+          "fileSizeBytes": 801072,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "8f0f3e1a54ec838cf5fbfd042f19a8fda7e36b98b9fbceb33112e7ac4f9943a0"
+          },
+          "dependencies": [],
+          "files": [
+            {
+              "path": "Plugins/AccSaber.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "76e34c6dc92b3a715d1010ae02f63843edf2d714ee4f33f0357d70526a681c61"
+              }
+            }
+          ]
+        },
+        {
+          "version": "1.2.2",
+          "gameVersions": [
+            "1.40.8"
+          ],
+          "downloadUrl": "https://github.com/not-dexter/accsaber-reloaded-plugin/releases/download/v1.2.2/1.40.8.zip",
+          "fileSizeBytes": 801064,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "f250c03a3e882e57ba6c6d93a08c85125d8e2a66b8ca03035bd4da94b29c4a98"
+          },
+          "dependencies": [],
+          "files": [
+            {
+              "path": "Plugins/AccSaber.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "fd23e6854c8b72b7ee72358ff4e8f604f6174cf7da3b6f9fdcad8d72081bd2c2"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "AdvancedPractice",
       "name": "AdvancedPractice",
       "summary": "Beat-based practice start, BPM speed and NJS controls.",

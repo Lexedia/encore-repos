@@ -546,5 +546,29 @@
       }
     ],
     "resolvedFrom": "kalbuus/BeatLocator@v0.1.2/*-1.40.2-1.40.8.zip"
+  },
+  "https://github.com/not-dexter/accsaber-reloaded-plugin/releases/download/v1.2.2/1.40.8.zip": {
+    "downloadUrl": "https://github.com/not-dexter/accsaber-reloaded-plugin/releases/download/v1.2.2/1.40.8.zip",
+    "sha256": "f250c03a3e882e57ba6c6d93a08c85125d8e2a66b8ca03035bd4da94b29c4a98",
+    "size": 801064,
+    "files": [
+      {
+        "path": "Plugins/AccSaber.dll",
+        "sha256": "fd23e6854c8b72b7ee72358ff4e8f604f6174cf7da3b6f9fdcad8d72081bd2c2"
+      }
+    ],
+    "resolvedFrom": "not-dexter/accsaber-reloaded-plugin@v1.2.2/1.40.8.zip"
+  },
+  "https://github.com/not-dexter/accsaber-reloaded-plugin/releases/download/v1.2.2/1.42.0.zip": {
+    "downloadUrl": "https://github.com/not-dexter/accsaber-reloaded-plugin/releases/download/v1.2.2/1.42.0.zip",
+    "sha256": "8f0f3e1a54ec838cf5fbfd042f19a8fda7e36b98b9fbceb33112e7ac4f9943a0",
+    "size": 801072,
+    "files": [
+      {
+        "path": "Plugins/AccSaber.dll",
+        "sha256": "76e34c6dc92b3a715d1010ae02f63843edf2d714ee4f33f0357d70526a681c61"
+      }
+    ],
+    "resolvedFrom": "not-dexter/accsaber-reloaded-plugin@v1.2.2/1.42.0.zip"
   }
 }
