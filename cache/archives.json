@@ -587,6 +587,18 @@
     ],
     "resolvedFrom": "not-dexter/accsaber-reloaded-plugin@v1.2.2/1.42.0.zip"
   },
+  "https://github.com/rakkyo150/CounterPlus-Improved/releases/download/2.16.0/Counters%2B-2.16.0-bs1.40.0-627a576.zip": {
+    "downloadUrl": "https://github.com/rakkyo150/CounterPlus-Improved/releases/download/2.16.0/Counters%2B-2.16.0-bs1.40.0-627a576.zip",
+    "sha256": "7921154863c3af7b6df653e9118ab46ed4e76178029c289cbf8ae2679b364fae",
+    "size": 1245087,
+    "files": [
+      {
+        "path": "Plugins/Counters+.dll",
+        "sha256": "f247085246c60bc05af193b9f6450aa059825539611f4cdceab6bd247c26ed34"
+      }
+    ],
+    "resolvedFrom": "rakkyo150/CounterPlus-Improved@2.16.0/*-bs1.40.0-*.zip"
+  },
   "https://github.com/rynan4818/ModsTabSorter/releases/download/v0.1.2/ModsTabSorter-0.1.2-bs1.37.4-b9fdf8c.zip": {
     "downloadUrl": "https://github.com/rynan4818/ModsTabSorter/releases/download/v0.1.2/ModsTabSorter-0.1.2-bs1.37.4-b9fdf8c.zip",
     "sha256": "a3403a7b0c6c67ecf6ed478575bfca8e4dfb58ad79baa3d7220272ec0240e1cf",

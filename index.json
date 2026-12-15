@@ -147,7 +147,10 @@
       "versions": [
         {
           "version": "1.0.0",
-          "gameVersions": [],
+          "gameVersions": [
+            "1.40.8",
+            "1.44.1"
+          ],
           "downloadUrl": "https://github.com/ModdingPink/AuthenticCredits/releases/download/v1.0.0/AuthenticCredits_1.0.0.zip",
           "fileSizeBytes": 8444,
           "hash": {
@@ -583,10 +586,48 @@
       ]
     },
     {
+      "id": "CountersPlus-Improved",
+      "name": "Counters+ Improved",
+      "summary": "(Improved Version)A combination of widely-used counters, all configurable in one Beat Saber mod.",
+      "description": "## 日本語版READMEは[こちら](README.md)\n\n# (Improved)CounterPlus\n\n![sample](Images/Counters+.png)\n\n## Differences from the original version\nIn ScoreCounter, ProgressCounter, CutCounter, NoteCounter, NoteLeftCounter, and SpeedCounter, it is now possible to add an arbitrary color for each arbitrary threshold. <br>\n~~For [CenterDistanceCounter](https://github.com/rakkyo150/CenterDistanceCounter), I created an interface that allows you to get more detailed information about the slashed notes.<br>~~\n\n\n## Settings\nPlease note that only the parts that differ from the original version will be covered.\n\n### ScoreCounter\nThreshold and color are divided into 7 levels.<br>\n|Item|Description|\n|:---|:---|\n|`Bloom`|Whether to enable bloom or not|\n|`Custom Score Colors`|Whether to add colors or not|\n|`Score1 Threshold`|How far from 100%|\n|`Score2 Threshold`|How far from `Score1 Threshold`|.\n|`Score3 Threshold`|How far from `Score2 Threshold`|\n|`Score4 Threshold`|How far from `Score3 Threshold`|\n|`Score5 Threshold`|How far from `Score4 Threshold`|\n|`Score6 Threshold`|How far from `Score5 Threshold`|\n|`Score1 Color`|select a color for `Score1 Threshold` to 100%| \n|`Score2 Color`|select a color for `Score2 Threshold` to `Score1 Threshold`| \n|`Score3 Color`|select a color for `Score3 Threshold` to `Score2 Threshold`|\n|`Score4 Color`|select a color for `Score4 Threshold` to `Score3 Threshold`|\n|`Score5 Color`|select a color for `Score5 Threshold` to `Score4 Threshold`| \n|`Score6 Color`|select a color for `Score6 Threshold` to `Score5 Threshold`|\n|`Score7 Color`|select a color below `Score6 Threshold`|\n\n### ProgressCounter\nThreshold and color are divided into 7 levels.\n|Item|Description|\n|:---|:---|\n|`Bloom`|Whether to enable bloom or not|\n|`Custom Progress Colors`|Whether to add colors or not|\n|`Progress1 Threshold`|How far from SongStart|\n|`Progress2 Threshold`|How far from `Progress1 Threshold`|.\n|`Progress3 Threshold`|How far from `Progress2 Threshold`|\n|`Progress4 Threshold`|How far from `Progress3 Threshold`?|\n|`Progress5 Threshold`|How far from `Progress4 Threshold`|\n|`Progress6 Threshold`|How far from `Progress5 Threshold`?|\n|`Progress1 Color`|select a color for `Progress1 Threshold` to 115| \n|`Progress2 Color`|select a color for `Progress2 Threshold` to `Progress1 Threshold`| \n|`Progress3 Color`|select a color for `Progress3 Threshold` to `Progress2 Threshold`|\n|`Progress4 Color`|select a color for `Progress4 Threshold` to `Progress3 Threshold`|\n|`Progress5 Color`|select a color for `Progress5 Threshold` to `Progress4 Threshold`| \n|`Progress6 Color`|select a color for `Progress6 Threshold` to `Progress5 Threshold`|\n|`Progress7 Color`|select a color below `Progress6 Threshold`|\n\n### CutCounter\nThreshold and color are divided into 7 levels.\n|Item|Description|\n|:---|:---|\n|`Bloom`|Whether to enable bloom or not|\n|`Custom Cut Colors`|Whether to add colors or not|\n|`Cut1 Threshold`|How far from 115|\n|`Cut2 Threshold`|How far from `Cut1 Threshold`|.\n|`Cut3 Threshold`|How far from `Cut2 Threshold`|\n|`Cut4 Threshold`|How far from `Cut3 Threshold`?|\n|`Cut5 Threshold`|How far from `Cut4 Threshold`|\n|`Cut6 Threshold`|How far from `Cut5 Threshold`?|\n|`Cut1 Color`|select a color for `Cut1 Threshold` to 115| \n|`Cut2 Color`|select a color for `Cut2 Threshold` to `Cut1 Threshold`| \n|`Cut3 Color`|select a color for `Cut3 Threshold` to `Cut2 Threshold`|\n|`Cut4 Color`|select a color for `Cut4 Threshold` to `Cut3 Threshold`|\n|`Cut5 Color`|select a color for `Cut5 Threshold` to `Cut4 Threshold`| \n|`Cut6 Color`|select a color for `Cut6 Threshold` to `Cut5 Threshold`|\n|`Cut7 Color`|select a color below `Cut6 Threshold`|\n\n### MissCounter\nThreshold and color are divided into 7 levels.\n|Item|Description|\n|:---|:---|\n|`Bloom`|Whether to enable bloom or not|\n|`Custom Miss Colors`|Whether to add colors or not|\n|`Miss1 Threshold`|How far from 0 miss|\n|`Miss2 Threshold`|How far from `Miss1 Threshold`|.\n|`Miss3 Threshold`|How far from `Miss2 Threshold`|\n|`Miss4 Threshold`|How far from `Miss3 Threshold`?|\n|`Miss5 Threshold`|How far from `Miss4 Threshold`|\n|`Miss6 Threshold`|How far from `Miss5 Threshold`?|\n|`Miss1 Color`|select a color for `Miss1 Threshold` to 115| \n|`Miss2 Color`|select a color for `Miss2 Threshold` to `Miss1 Threshold`| \n|`Miss3 Color`|select a color for `Miss3 Threshold` to `Miss2 Threshold`|\n|`Miss4 Color`|select a color for `Miss4 Threshold` to `Miss3 Threshold`|\n|`Miss5 Color`|select a color for `Miss5 Threshold` to `Miss4 Threshold`| \n|`Miss6 Color`|select a color for `Miss6 Threshold` to `Miss5 Threshold`|\n|`Miss7 Color`|select a color below `Miss6 Threshold`|\n\n### NoteCounter\nThreshold and color are divided into seven levels.\n|Item|Description|\n|:---|:---|\n|`Bloom`|Whether to enable bloom or not|\n|`Custom Note Colors`|Whether to add colors or not|\n|`Note1 Threshold`|How far from goodcut100%| \n|`Note2 Threshold`|How far from `Note1 Threshold`|\n|`Note3 Threshold`|How far from `Note2 Threshold`|\n|`Note4 Threshold`|How far from `Note3 Threshold`|\n|`Note5 Threshold`|How far from `Note4 Threshold`|\n|`Note1 Color`|select a color for `Note1 Threshold` to 115|\n|`Note2 Color`|select a color for `Note2 Threshold` to `Note1 Threshold`| \n|`Note3 Color`|select a color for `Note3 Threshold` to `Note2 Threshold`|\n|`Note4 Color`|select a color for `Note4 Threshold` to `Note3 Threshold`|\n|`Note5 Color`|select a color for `Note5 Threshold` to `Note4 Threshold`|\n|`Note5 Color`|select a color for `Note5 Threshold` to `Note4 Threshold`| \n|`Note6 Color`|select a color for `Note6 Threshold` to `Note5 Threshold`|\n|`Note7 Color`|select a color below `Note6 Threshold`|\n\n### NoteLeftCounter\nThreshold and color are divided into 7 levels.\n|Item|Description|\n|:---|:---|\n|`Bloom`|Whether to enable bloom or not|\n|`Custom Notes Left Colors`|Whether to add colors|\n|`Left1 Threshold`|How far from NotesLeft 100%| \n|`Left2 Threshold`|How far from `Left3 Threshold`|\n|`Left3 Threshold`|How far from `Left2 Threshold`| \n|`Left4 Threshold`|How far from `Left3 Threshold`| \n|`Left5 Threshold`|How far from `Left4 Threshold`| \n|`Left1 Color`|select a color for `Left1 Threshold` to 115|\n|`Left2 Color`|select a color for `Left2 Threshold` to `Left1 Threshold`| \n|`Left3 Color`|select a color for `Left3 Threshold` to `Left2 Threshold`| \n|`Left4 Color`|select a color for `Left4 Threshold` to `Left3 Threshold`|\n|`Left5 Color`|select a color for `Left5 Threshold` to `Left4 Threshold`| \n|`Left6 Color`|select a color for `Left6 Threshold` to `Left5 Threshold`|\n|`Left7 Color`|select a color below `Left6 Threshold`|\n|`Left Last Color`|Select the color when the number of remaining notes is 0|\n\n## SpeedCounter\nThreshold and color are divided into 7 levels.\n|Item|Description|\n|:---|:---|\n|`Bloom`|Whether to enable bloom or not|\n|`Custom Speed Colors`|Whether to add colors|\n|`Speed1 Threshold`|Where from the highest speed tire| \n|`Speed2 Threshold`|How far from `Speed1 Threshold`|\n|`Speed3 Threshold`|How far from `Speed2 Threshold`| \n|`Speed4 Threshold`|How far from `Speed3 Threshold`|\n|`Speed5 Threshold`|How far from `Speed4 Threshold`|\n|`Speed1 Color`|select a color for `Speed1 Threshold` to 115| \n|`Speed2 Color`|select a color for `Speed2 Threshold` to `Speed1 Threshold`|\n|`Speed3 Color`|Select a color for `Speed3 Threshold` to `Speed2 Threshold`|\n|`Speed4 Color`|Select a color for `Speed4 Threshold` to `Speed3 Threshold`|\n|`Speed5 Color`|Select a color for `Speed5 Threshold` to `Speed4 Threshold`|\n|`Speed6 Color`|Select a color for `Speed6 Threshold` to `Speed5 Threshold`|\n|`Speed7 Color`|select a color below `Speed6 Threshold`|\n",
+      "category": "ui",
+      "author": "rakkyo",
+      "sourceUrl": "https://github.com/rakkyo150/CounterPlus-Improved",
+      "issuesUrl": "https://github.com/rakkyo150/CounterPlus-Improved/issues",
+      "versions": [
+        {
+          "version": "2.16.0",
+          "gameVersions": [
+            "1.40.8"
+          ],
+          "downloadUrl": "https://github.com/rakkyo150/CounterPlus-Improved/releases/download/2.16.0/Counters%2B-2.16.0-bs1.40.0-627a576.zip",
+          "fileSizeBytes": 1245087,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "7921154863c3af7b6df653e9118ab46ed4e76178029c289cbf8ae2679b364fae"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:130",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Counters+.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "f247085246c60bc05af193b9f6450aa059825539611f4cdceab6bd247c26ed34"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Duplicati",
       "name": "Duplicati",
       "summary": "Removes duplicate maps from CustomLevels, keeping one copy.",
-      "category": "tools",
+      "category": "Tools",
       "author": "Ryleeeee",
       "sourceUrl": "https://github.com/RyleeeeeUwU/Duplicati",
       "issuesUrl": "https://github.com/RyleeeeeUwU/Duplicati/issues",
@@ -842,7 +883,10 @@
       "versions": [
         {
           "version": "0.1.2",
-          "gameVersions": [],
+          "gameVersions": [
+            "1.40.8",
+            "1.44.1"
+          ],
           "downloadUrl": "https://github.com/rynan4818/ModsTabSorter/releases/download/v0.1.2/ModsTabSorter-0.1.2-bs1.37.4-b9fdf8c.zip",
           "fileSizeBytes": 9877,
           "hash": {
