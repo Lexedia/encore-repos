@@ -1,0 +1,9 @@
+name = "ModsTabsSorter"
+author = "rynan4818"
+summary = "This Beat Saber plugin allows you to customize and save the display order of the items in the MODS tab on the left side of the song selection menu."
+github = "rynan4818/ModsTabsSorter"
+category = "ui"
+
+[[release]]
+tag = "v0.1.2"
+asset = "*-bs1.37.4-*.dll"
