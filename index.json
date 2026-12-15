@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "moe.lexedia.encore-repos",
-  "name": "Collection of various mods",
+  "name": "A repository of multiple mods gathered",
   "owner": "Lexedia",
   "contactUrl": "https://github.com/Lexedia/encore-repos/issues",
   "infoUrl": "https://github.com/Lexedia/encore-repos",
@@ -74,6 +74,40 @@
               "hash": {
                 "algorithm": "sha256",
                 "value": "7170f1c81dbc68de0a9d2fa73f2a3a36e5265c3aea8eba846a1dc363e34d47fa"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "AuthenticCredits",
+      "name": "AuthenticCredits",
+      "summary": "A mod that adds in level creator/lighter credits for OST/DLC levels.",
+      "author": "Pink",
+      "sourceUrl": "https://github.com/ModdingPink/AuthenticCredits",
+      "issuesUrl": "https://github.com/ModdingPink/AuthenticCredits/issues",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "gameVersions": [],
+          "downloadUrl": "https://github.com/ModdingPink/AuthenticCredits/releases/download/v1.0.0/AuthenticCredits_1.0.0.zip",
+          "fileSizeBytes": 8444,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "5ecdc337c104f20508ba30d7f947cde858675491c22539e4ed4f091a656deb2c"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:130",
+            "beatmods:58"
+          ],
+          "files": [
+            {
+              "path": "Plugins/AuthenticCredits.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "484ccee420e7d8c46222f9393694cd11b9cf70586807747f6443ce3d47d58259"
               }
             }
           ]
@@ -448,6 +482,216 @@
       ]
     },
     {
+      "id": "Duplicati",
+      "name": "Duplicati",
+      "summary": "Removes duplicate maps from CustomLevels, keeping one copy.",
+      "author": "Ryleeeee",
+      "sourceUrl": "https://github.com/RyleeeeeUwU/Duplicati",
+      "issuesUrl": "https://github.com/RyleeeeeUwU/Duplicati/issues",
+      "versions": [
+        {
+          "version": "1.1.2",
+          "gameVersions": [
+            "1.44.1"
+          ],
+          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.2/Duplicati-1.1.2-bs1.44.1.zip",
+          "fileSizeBytes": 15306,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "1b5d823567bb5b02a7e7beaeddd773a9d5aa1a1c38dbe3c8a463d47cd94d2dd3"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Duplicati.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "e79a2f689d92165dc9162408ed45dcbc2cd37686b9926e951d354d5d9add1933"
+              }
+            }
+          ]
+        },
+        {
+          "version": "1.1.2",
+          "gameVersions": [
+            "1.40.8"
+          ],
+          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.2/Duplicati-1.1.2-bs1.40.8.zip",
+          "fileSizeBytes": 15303,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "44644652bc80cb368c6a38c5838b0543621a6cbee70837815419079c4a52a058"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Duplicati.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "22fa14dedf0a5f1996c8e6b03a9667ae66cdaef80d83fc3cb267dd25f2e9a6f8"
+              }
+            }
+          ]
+        },
+        {
+          "version": "1.1.1",
+          "gameVersions": [
+            "1.44.1"
+          ],
+          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.1/Duplicati-1.1.1-bs1.44.1.zip",
+          "fileSizeBytes": 13304,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "76c5ae0cd5dcb022b8ba3bd3741e658d4b3286304e3e13ce488fb38aa1406a93"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Duplicati.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "f699a178235c8d0978537b6084639958df1bb7f4549881a768d057d8a7c1ed51"
+              }
+            }
+          ]
+        },
+        {
+          "version": "1.1.1",
+          "gameVersions": [
+            "1.40.8"
+          ],
+          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.1/Duplicati-1.1.1-bs1.40.8.zip",
+          "fileSizeBytes": 13302,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "56ec96dd2082a233a9befc3ebb8475e87f6ee83ca0f002a961f86e569bd7407c"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Duplicati.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "5f9fb4cc0f2df13897d834b1d17e21bc1e831dd3c141bc02bb5c8815bd2b2913"
+              }
+            }
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "gameVersions": [
+            "1.44.1"
+          ],
+          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.42.0-1.44.1.zip",
+          "fileSizeBytes": 13152,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "c0004bc93e8008794737b348e1530e08efbf95cadf0c8afd481ce15e5b09fff5"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Duplicati.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "8bc6408d4df60488602e83cc7301084f399097544f3a57be0f87991cd596e200"
+              }
+            }
+          ]
+        },
+        {
+          "version": "1.1.0",
+          "gameVersions": [
+            "1.40.8"
+          ],
+          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.40.2-1.40.8.zip",
+          "fileSizeBytes": 13150,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "e08012d27a26f5105c71200f7da81ed509a7436563b1497d5593e272fb1c42ee"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Duplicati.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "33f03916e53467282c27cff98f09ae6086012c1c10111a61c379fd51fc46237a"
+              }
+            }
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "gameVersions": [
+            "1.44.1"
+          ],
+          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/Release/Duplicati-1.0.0-bs1.44.1.zip",
+          "fileSizeBytes": 10128,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "0922758ee1c6be0a6405ebee7a5e41bb97ab18a60572c434d87a6d621a4abb7f"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Duplicati.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "1ce6f48ac05f451e0af3f5ea5269fea3d9357d03b7e5176d0501256d15f47cba"
+              }
+            }
+          ]
+        },
+        {
+          "version": "1.0.0",
+          "gameVersions": [
+            "1.40.8"
+          ],
+          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/Release/Duplicati-1.0.0-bs1.40.8.zip",
+          "fileSizeBytes": 10127,
+          "hash": {
+            "algorithm": "sha256",
+            "value": "5ef699bebfafe0837552e2cf56cf42755fb1203edf21f1075c88c9970a1cf161"
+          },
+          "dependencies": [
+            "beatmods:1",
+            "beatmods:96"
+          ],
+          "files": [
+            {
+              "path": "Plugins/Duplicati.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "f8e36f214b90ec40d12771f1bc8190dd214d83a2e766286594d55d05d3181056"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "Heck",
       "identity": "beatmods:338",
       "name": "Heck",
@@ -756,209 +1000,72 @@
       ]
     },
     {
-      "id": "Duplicati",
-      "name": "Unicoder",
-      "summary": "Removes duplicate maps from CustomLevels, keeping one copy.",
-      "author": "Ryleeeee",
-      "sourceUrl": "https://github.com/RyleeeeeUwU/Duplicati",
-      "issuesUrl": "https://github.com/RyleeeeeUwU/Duplicati/issues",
+      "id": "ReeCamera",
+      "name": "ReeCamera",
+      "author": "Reezonate",
+      "sourceUrl": "https://github.com/Reezonate/ReeCamera",
+      "issuesUrl": "https://github.com/Reezonate/ReeCamera/issues",
       "versions": [
         {
-          "version": "1.1.2",
+          "version": "0.0.5",
           "gameVersions": [
             "1.44.1"
           ],
-          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.2/Duplicati-1.1.2-bs1.44.1.zip",
-          "fileSizeBytes": 15306,
+          "downloadUrl": "https://github.com/Reezonate/ReeCamera/releases/download/v0.0.5/ReeCamera.1.42.0.zip",
+          "fileSizeBytes": 330600,
           "hash": {
             "algorithm": "sha256",
-            "value": "1b5d823567bb5b02a7e7beaeddd773a9d5aa1a1c38dbe3c8a463d47cd94d2dd3"
+            "value": "76fb8efa1103ed18d7913c63818cb2699785fb3718d394176d5e2a6938842c24"
           },
           "dependencies": [
             "beatmods:1",
-            "beatmods:96"
+            "beatmods:265"
           ],
           "files": [
             {
-              "path": "Plugins/Duplicati.dll",
+              "path": "Plugins/CameraUtils.dll",
               "hash": {
                 "algorithm": "sha256",
-                "value": "e79a2f689d92165dc9162408ed45dcbc2cd37686b9926e951d354d5d9add1933"
+                "value": "7f4baf010f736b9a49d1b7ef5bc2cdea81401d25d572db54cb1d1938f07843df"
+              }
+            },
+            {
+              "path": "Plugins/ReeCamera.dll",
+              "hash": {
+                "algorithm": "sha256",
+                "value": "ebb6368a968d9c0e4602ee7c8175fd4272bd44c52bf65d8d09fceeb1f86a89bc"
               }
             }
           ]
         },
         {
-          "version": "1.1.2",
-          "gameVersions": [
-            "1.40.8"
-          ],
-          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.2/Duplicati-1.1.2-bs1.40.8.zip",
-          "fileSizeBytes": 15303,
-          "hash": {
-            "algorithm": "sha256",
-            "value": "44644652bc80cb368c6a38c5838b0543621a6cbee70837815419079c4a52a058"
-          },
-          "dependencies": [
-            "beatmods:1",
-            "beatmods:96"
-          ],
-          "files": [
-            {
-              "path": "Plugins/Duplicati.dll",
-              "hash": {
-                "algorithm": "sha256",
-                "value": "22fa14dedf0a5f1996c8e6b03a9667ae66cdaef80d83fc3cb267dd25f2e9a6f8"
-              }
-            }
-          ]
-        },
-        {
-          "version": "1.1.1",
+          "version": "0.0.5",
           "gameVersions": [
             "1.44.1"
           ],
-          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.1/Duplicati-1.1.1-bs1.44.1.zip",
-          "fileSizeBytes": 13304,
+          "downloadUrl": "https://github.com/Reezonate/ReeCamera/releases/download/v0.0.5/ReeCamera.1.37.5-1.40.8.zip",
+          "fileSizeBytes": 330344,
           "hash": {
             "algorithm": "sha256",
-            "value": "76c5ae0cd5dcb022b8ba3bd3741e658d4b3286304e3e13ce488fb38aa1406a93"
+            "value": "dc58bd4ed242a40c3b762339606cc958d6a9418c89df6759b51b1bf3890d0a35"
           },
           "dependencies": [
             "beatmods:1",
-            "beatmods:96"
+            "beatmods:265"
           ],
           "files": [
             {
-              "path": "Plugins/Duplicati.dll",
+              "path": "Plugins/CameraUtils.dll",
               "hash": {
                 "algorithm": "sha256",
-                "value": "f699a178235c8d0978537b6084639958df1bb7f4549881a768d057d8a7c1ed51"
+                "value": "7176cf56d21906af3ebbd9da33fd21251721193f6ba470bb5d60372fee1ae4c2"
               }
-            }
-          ]
-        },
-        {
-          "version": "1.1.1",
-          "gameVersions": [
-            "1.40.8"
-          ],
-          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.1/Duplicati-1.1.1-bs1.40.8.zip",
-          "fileSizeBytes": 13302,
-          "hash": {
-            "algorithm": "sha256",
-            "value": "56ec96dd2082a233a9befc3ebb8475e87f6ee83ca0f002a961f86e569bd7407c"
-          },
-          "dependencies": [
-            "beatmods:1",
-            "beatmods:96"
-          ],
-          "files": [
+            },
             {
-              "path": "Plugins/Duplicati.dll",
+              "path": "Plugins/ReeCamera.dll",
               "hash": {
                 "algorithm": "sha256",
-                "value": "5f9fb4cc0f2df13897d834b1d17e21bc1e831dd3c141bc02bb5c8815bd2b2913"
-              }
-            }
-          ]
-        },
-        {
-          "version": "1.1.0",
-          "gameVersions": [
-            "1.44.1"
-          ],
-          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.42.0-1.44.1.zip",
-          "fileSizeBytes": 13152,
-          "hash": {
-            "algorithm": "sha256",
-            "value": "c0004bc93e8008794737b348e1530e08efbf95cadf0c8afd481ce15e5b09fff5"
-          },
-          "dependencies": [
-            "beatmods:1",
-            "beatmods:96"
-          ],
-          "files": [
-            {
-              "path": "Plugins/Duplicati.dll",
-              "hash": {
-                "algorithm": "sha256",
-                "value": "8bc6408d4df60488602e83cc7301084f399097544f3a57be0f87991cd596e200"
-              }
-            }
-          ]
-        },
-        {
-          "version": "1.1.0",
-          "gameVersions": [
-            "1.40.8"
-          ],
-          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.40.2-1.40.8.zip",
-          "fileSizeBytes": 13150,
-          "hash": {
-            "algorithm": "sha256",
-            "value": "e08012d27a26f5105c71200f7da81ed509a7436563b1497d5593e272fb1c42ee"
-          },
-          "dependencies": [
-            "beatmods:1",
-            "beatmods:96"
-          ],
-          "files": [
-            {
-              "path": "Plugins/Duplicati.dll",
-              "hash": {
-                "algorithm": "sha256",
-                "value": "33f03916e53467282c27cff98f09ae6086012c1c10111a61c379fd51fc46237a"
-              }
-            }
-          ]
-        },
-        {
-          "version": "1.0.0",
-          "gameVersions": [
-            "1.44.1"
-          ],
-          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/Release/Duplicati-1.0.0-bs1.44.1.zip",
-          "fileSizeBytes": 10128,
-          "hash": {
-            "algorithm": "sha256",
-            "value": "0922758ee1c6be0a6405ebee7a5e41bb97ab18a60572c434d87a6d621a4abb7f"
-          },
-          "dependencies": [
-            "beatmods:1",
-            "beatmods:96"
-          ],
-          "files": [
-            {
-              "path": "Plugins/Duplicati.dll",
-              "hash": {
-                "algorithm": "sha256",
-                "value": "1ce6f48ac05f451e0af3f5ea5269fea3d9357d03b7e5176d0501256d15f47cba"
-              }
-            }
-          ]
-        },
-        {
-          "version": "1.0.0",
-          "gameVersions": [
-            "1.40.8"
-          ],
-          "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/Release/Duplicati-1.0.0-bs1.40.8.zip",
-          "fileSizeBytes": 10127,
-          "hash": {
-            "algorithm": "sha256",
-            "value": "5ef699bebfafe0837552e2cf56cf42755fb1203edf21f1075c88c9970a1cf161"
-          },
-          "dependencies": [
-            "beatmods:1",
-            "beatmods:96"
-          ],
-          "files": [
-            {
-              "path": "Plugins/Duplicati.dll",
-              "hash": {
-                "algorithm": "sha256",
-                "value": "f8e36f214b90ec40d12771f1bc8190dd214d83a2e766286594d55d05d3181056"
+                "value": "be16d3fc245762d21848dd3a43520bea1bce0ade460d18f7172f4194ae62ba7b"
               }
             }
           ]

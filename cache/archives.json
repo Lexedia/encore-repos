@@ -143,6 +143,18 @@
     },
     "resolvedFrom": "Lexedia/Chromason@0.1.0/*-bs1.42.0-to-1.44.1-*.dll"
   },
+  "https://github.com/ModdingPink/AuthenticCredits/releases/download/v1.0.0/AuthenticCredits_1.0.0.zip": {
+    "downloadUrl": "https://github.com/ModdingPink/AuthenticCredits/releases/download/v1.0.0/AuthenticCredits_1.0.0.zip",
+    "sha256": "5ecdc337c104f20508ba30d7f947cde858675491c22539e4ed4f091a656deb2c",
+    "size": 8444,
+    "files": [
+      {
+        "path": "Plugins/AuthenticCredits.dll",
+        "sha256": "484ccee420e7d8c46222f9393694cd11b9cf70586807747f6443ce3d47d58259"
+      }
+    ],
+    "resolvedFrom": "ModdingPink/AuthenticCredits@v1.0.0/AuthenticCredits_1.0.0.zip"
+  },
   "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.1.0/NotCounters-1.1.0-bs1.40.8.zip": {
     "downloadUrl": "https://github.com/NotNic182/NotCounters/releases/download/BS-1.40.8-v1.1.0/NotCounters-1.1.0-bs1.40.8.zip",
     "sha256": "cea089bcd70916268c112110bdc7069769c6fcf46832367299fca6ab3c2e8130",
@@ -262,6 +274,54 @@
       }
     ],
     "resolvedFrom": "NotNic182/NotCounters@BS-1.44.1/*-bs1.44.1.zip"
+  },
+  "https://github.com/Reezonate/ReeCamera/releases/download/v0.0.5/ReeCamera.1.37.5-1.40.8.zip": {
+    "downloadUrl": "https://github.com/Reezonate/ReeCamera/releases/download/v0.0.5/ReeCamera.1.37.5-1.40.8.zip",
+    "sha256": "dc58bd4ed242a40c3b762339606cc958d6a9418c89df6759b51b1bf3890d0a35",
+    "size": 330344,
+    "files": [
+      {
+        "path": "Plugins/CameraUtils.dll",
+        "sha256": "7176cf56d21906af3ebbd9da33fd21251721193f6ba470bb5d60372fee1ae4c2"
+      },
+      {
+        "path": "Plugins/ReeCamera.dll",
+        "sha256": "be16d3fc245762d21848dd3a43520bea1bce0ade460d18f7172f4194ae62ba7b"
+      }
+    ],
+    "ignored": [
+      "UserData/ReeCamera/CustomTextures/Smile.png",
+      "UserData/ReeCamera/CustomTextures/SmoothFadeMask.png",
+      "UserData/ReeCamera/Presets/Nothing (0 Cameras).json",
+      "UserData/ReeCamera/Presets/Simple (1 Camera).json",
+      "UserData/ReeCamera/Presets/Video (3 Cameras).json",
+      "UserData/ReeCamera/Presets/test.json"
+    ],
+    "resolvedFrom": "Reezonate/ReeCamera@v0.0.5/*.1.37.5-1.40.8.zip"
+  },
+  "https://github.com/Reezonate/ReeCamera/releases/download/v0.0.5/ReeCamera.1.42.0.zip": {
+    "downloadUrl": "https://github.com/Reezonate/ReeCamera/releases/download/v0.0.5/ReeCamera.1.42.0.zip",
+    "sha256": "76fb8efa1103ed18d7913c63818cb2699785fb3718d394176d5e2a6938842c24",
+    "size": 330600,
+    "files": [
+      {
+        "path": "Plugins/CameraUtils.dll",
+        "sha256": "7f4baf010f736b9a49d1b7ef5bc2cdea81401d25d572db54cb1d1938f07843df"
+      },
+      {
+        "path": "Plugins/ReeCamera.dll",
+        "sha256": "ebb6368a968d9c0e4602ee7c8175fd4272bd44c52bf65d8d09fceeb1f86a89bc"
+      }
+    ],
+    "ignored": [
+      "UserData/ReeCamera/CustomTextures/Smile.png",
+      "UserData/ReeCamera/CustomTextures/SmoothFadeMask.png",
+      "UserData/ReeCamera/Presets/Nothing (0 Cameras).json",
+      "UserData/ReeCamera/Presets/Simple (1 Camera).json",
+      "UserData/ReeCamera/Presets/Video (3 Cameras).json",
+      "UserData/ReeCamera/Presets/test.json"
+    ],
+    "resolvedFrom": "Reezonate/ReeCamera@v0.0.5/*1.42.0.zip"
   },
   "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.40.2-1.40.8.zip": {
     "downloadUrl": "https://github.com/RyleeeeeUwU/Duplicati/releases/download/1.1.0/Duplicati-1.1.0-bs1.40.2-1.40.8.zip",
